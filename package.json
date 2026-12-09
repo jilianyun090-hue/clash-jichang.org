@@ -4,9 +4,9 @@
   "version": "3.0.0",
   "type": "module",
   "scripts": {
-    "build": "mkdir -p /tmp/rl-home && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt generate && rm -rf dist && cp -R .output/public dist",
+    "build": "mkdir -p /tmp/rl-home && rm -rf dist && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt generate && if [ -d .output/public ] && [ ! -d dist ]; then cp -R .output/public dist; fi",
     "dev": "mkdir -p /tmp/rl-home && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt dev",
-    "generate": "mkdir -p /tmp/rl-home && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt generate && rm -rf dist && cp -R .output/public dist",
+    "generate": "mkdir -p /tmp/rl-home && rm -rf dist && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt generate && if [ -d .output/public ] && [ ! -d dist ]; then cp -R .output/public dist; fi",
     "preview": "mkdir -p /tmp/rl-home && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt preview",
     "postinstall": "mkdir -p /tmp/rl-home && HOME=/tmp/rl-home NUXT_TELEMETRY_DISABLED=1 nuxt prepare",
     "dataset:build": "node scripts/build-dataset.mjs",
