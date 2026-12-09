@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-09T13:46:32.064Z",
+  "results": [
+    {
+      "domain": "jlyvipaff.com",
+      "status": 403,
+      "ok": false
+    },
+    {
+      "domain": "gntvipaff.cc",
+      "status": 403,
+      "ok": false
+    },
+    {
+      "domain": "dalaoyunaff.com",
+      "status": 403,
+      "ok": false
+    },
+    {
+      "domain": "clash-jichang.com",
+      "status": 403,
+      "ok": false
+    },
+    {
+      "domain": "clash-jichang.org",
+      "status": 403,
+      "ok": false
+    }
+  ]
+}

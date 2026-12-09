@@ -1,0 +1,1398 @@
+{
+  "checkedAt": "2026-12-09T14:29:08.556Z",
+  "liveProbeExecuted": true,
+  "totalRawRecords": 58,
+  "excludedCount": 1,
+  "flaggedCount": 9,
+  "records": [
+    {
+      "displayOrder": 1,
+      "name": "极连云",
+      "trimmedName": "极连云",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW",
+      "hostname": "haozevpn02.jlyvipaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "6aTAi9bW",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.jlyvipaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 13 05:41:41 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 2,
+      "name": "光年梯",
+      "trimmedName": "光年梯",
+      "excluded": false,
+      "registrationUrl": "https://gnt001.gntvipaff.cc/#/?code=j1ufpE44",
+      "hostname": "gnt001.gntvipaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "j1ufpE44",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "gnt001.gntvipaff.cc",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 17 13:13:38 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 3,
+      "name": "大佬云",
+      "trimmedName": "大佬云",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY",
+      "hostname": "haozevpn01.dalaoyunaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "xA9jCleY",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.dalaoyunaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 13 19:22:40 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 4,
+      "name": "影子vpn",
+      "trimmedName": "影子vpn",
+      "excluded": false,
+      "registrationUrl": "https://www.yingzi03.com/register?code=X7XPN1cS",
+      "hostname": "www.yingzi03.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "X7XPN1cS",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "www.yingzi01.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Jan 25 10:44:25 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 5,
+      "name": "熊猫",
+      "trimmedName": "熊猫",
+      "excluded": false,
+      "registrationUrl": "https://cl888.cailudl.com:9999/#/register?code=kBhb2LlC",
+      "hostname": "cl888.cailudl.com",
+      "protocol": "https:",
+      "port": "9999",
+      "inviteCode": "kBhb2LlC",
+      "staticFlags": [
+        "UNUSUAL_PORT_9999"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "cl888.cailudl.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  4 13:21:29 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 6,
+      "name": "锦云",
+      "trimmedName": "锦云",
+      "excluded": false,
+      "registrationUrl": "https://216.236.63.115/#/register?code=BIGc8qrQ",
+      "hostname": "216.236.63.115",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "BIGc8qrQ",
+      "staticFlags": [
+        "BARE_IP"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": null,
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 13 08:15:48 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 7,
+      "name": "花云",
+      "trimmedName": "花云",
+      "excluded": false,
+      "registrationUrl": "https://api-flowercloud.com/aff.php?aff=16018",
+      "hostname": "api-flowercloud.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "16018",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 403,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "api-flowercloud.com",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb  3 10:35:37 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 8,
+      "name": "星岛梦",
+      "trimmedName": "星岛梦",
+      "excluded": false,
+      "registrationUrl": "https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj",
+      "hostname": "wuyou202001.xdmvipaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "olWCiAhj",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 302,
+        "location": "https://xm02.xingdaomengaff.com/",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "xdmvipaff.cc",
+          "issuerO": "Google Trust Services",
+          "validTo": "Jan 30 00:44:37 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 9,
+      "name": "快狸",
+      "trimmedName": "快狸",
+      "excluded": false,
+      "registrationUrl": "https://yyo649929.kuailiaff.com/#/register?code=G56QwHto",
+      "hostname": "yyo649929.kuailiaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "G56QwHto",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.kuailiaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 07:31:45 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 10,
+      "name": "lizione",
+      "trimmedName": "lizione",
+      "excluded": false,
+      "registrationUrl": "https://lizione.vip/#/register?code=Wmf3jYMy",
+      "hostname": "lizione.vip",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "Wmf3jYMy",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "lizione.vip",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Jan 17 07:49:33 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 11,
+      "name": "哆啦A梦",
+      "trimmedName": "哆啦A梦",
+      "excluded": false,
+      "registrationUrl": "https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k",
+      "hostname": "store.yyds2-doraemon.site",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "5VxQMw0k",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 403,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "yyds2-doraemon.site",
+          "issuerO": "Google Trust Services",
+          "validTo": "Jan 26 01:21:27 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 12,
+      "name": "龙猫云",
+      "trimmedName": "龙猫云",
+      "excluded": false,
+      "registrationUrl": "https://inv05.lmaff01.cc/register?aff=fQgKL9YC",
+      "hostname": "inv05.lmaff01.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "fQgKL9YC",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "lmaff01.cc",
+          "issuerO": "Google Trust Services",
+          "validTo": "Mar  3 20:25:34 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 13,
+      "name": "Lumina",
+      "trimmedName": "Lumina",
+      "excluded": false,
+      "registrationUrl": "https://lumina.yakit.de5.net/#/register?code=dCgHyjFi",
+      "hostname": "lumina.yakit.de5.net",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "dCgHyjFi",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 403,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "lumina.yakit.de5.net",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  4 19:46:47 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 14,
+      "name": "榴莲云",
+      "trimmedName": "榴莲云",
+      "excluded": false,
+      "registrationUrl": "https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9",
+      "hostname": "haibing01.liulianyunaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "0lnqSPF9",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.liulianyunaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 08:16:52 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 15,
+      "name": "灯塔机场",
+      "trimmedName": "灯塔机场",
+      "excluded": false,
+      "registrationUrl": "https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web",
+      "hostname": "www.dengta12.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "Fz0wIDwv",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 403,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "dengta12.com",
+          "issuerO": "Google Trust Services",
+          "validTo": "Mar  1 19:54:03 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 16,
+      "name": " ",
+      "trimmedName": "",
+      "excluded": true,
+      "registrationUrl": "https://vipmjj01.jlyvipaff.com/#/?code=V5AAqBYr",
+      "hostname": "vipmjj01.jlyvipaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "V5AAqBYr",
+      "staticFlags": [
+        "EMPTY_NAME_EXCLUDED"
+      ],
+      "liveProbe": null
+    },
+    {
+      "displayOrder": 17,
+      "name": "二猫云",
+      "trimmedName": "二猫云",
+      "excluded": false,
+      "registrationUrl": "https://august.ermaoaff.com/#/register?code=EDo6hBTI",
+      "hostname": "august.ermaoaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "EDo6hBTI",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.ermaoaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 09:37:23 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 18,
+      "name": "奈云",
+      "trimmedName": "奈云",
+      "excluded": false,
+      "registrationUrl": "https://www.anyaff.cc?path=register&code=A612DB2z",
+      "hostname": "www.anyaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "A612DB2z",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 521,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "anyaff.cc",
+          "issuerO": "Google Trust Services",
+          "validTo": "Mar  2 18:32:20 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 19,
+      "name": "速界",
+      "trimmedName": "速界",
+      "excluded": false,
+      "registrationUrl": "https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7",
+      "hostname": "everett7623.speedworldaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "r7IOqoY7",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.speedworldaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 13 23:57:12 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 20,
+      "name": "秒秒云",
+      "trimmedName": "秒秒云",
+      "excluded": false,
+      "registrationUrl": "https://141.11.77.26/#/register?code=g3bq7bpK",
+      "hostname": "141.11.77.26",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "g3bq7bpK",
+      "staticFlags": [
+        "BARE_IP"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": null,
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 15 16:47:43 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 21,
+      "name": "飞猫云",
+      "trimmedName": "飞猫云",
+      "excluded": false,
+      "registrationUrl": "https://flycat.flycatvipaff.cc/#/?code=1arEKHqh",
+      "hostname": "flycat.flycatvipaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "1arEKHqh",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 307,
+        "location": "https://sk99.fei9sjf.xyz/",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "flycatvipaff.cc",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb  3 19:59:03 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 22,
+      "name": "隐云",
+      "trimmedName": "隐云",
+      "excluded": false,
+      "registrationUrl": "https://wkacc.xyz/?code=711d7afb",
+      "hostname": "wkacc.xyz",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "711d7afb",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "wkacc.xyz",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Mar  3 18:32:37 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 23,
+      "name": "可信云",
+      "trimmedName": "可信云",
+      "excluded": false,
+      "registrationUrl": "https://haibing822.kosingaff.com/#/register?code=zcjBlIde",
+      "hostname": "haibing822.kosingaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "zcjBlIde",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.kosingaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 12:35:42 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 24,
+      "name": "跨界云",
+      "trimmedName": "跨界云",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn.kuajieaff.com/#/?code=dp4EdOAa",
+      "hostname": "haozevpn.kuajieaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "dp4EdOAa",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.kuajieaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  4 18:44:19 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 25,
+      "name": "唯兔云",
+      "trimmedName": "唯兔云",
+      "excluded": false,
+      "registrationUrl": "https://haoze.v2yunvipaff.com/#/?code=trJG2874",
+      "hostname": "haoze.v2yunvipaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "trJG2874",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.v2yunvipaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  5 09:13:23 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 26,
+      "name": "边缘节点",
+      "trimmedName": "边缘节点",
+      "excluded": false,
+      "registrationUrl": "https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ",
+      "hostname": "zoio.edgenovaaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "Oy1wZvzJ",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.edgenovaaff.cc",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 12:53:15 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 27,
+      "name": "U1S1",
+      "trimmedName": "U1S1",
+      "excluded": false,
+      "registrationUrl": "https://haoze.vipaff.cc/#/?code=TV9ROgLG",
+      "hostname": "haoze.vipaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "TV9ROgLG",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.vipaff.cc",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  5 12:07:45 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 28,
+      "name": "99吧",
+      "trimmedName": "99吧",
+      "excluded": false,
+      "registrationUrl": "https://99ba.net/register?code=Uni7IOJh",
+      "hostname": "99ba.net",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "Uni7IOJh",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "99ba.net",
+          "issuerO": "Google Trust Services",
+          "validTo": "Feb 27 19:20:59 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 29,
+      "name": "Edge-X",
+      "trimmedName": "Edge-X",
+      "excluded": false,
+      "registrationUrl": "https://edge-invite.net/#/register?code=73ienU2h",
+      "hostname": "edge-invite.net",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "73ienU2h",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 301,
+        "location": "https://edgex.52kok.cn/",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "edge-invite.net",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 18 10:19:33 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 30,
+      "name": "浪网",
+      "trimmedName": "浪网",
+      "excluded": false,
+      "registrationUrl": "http://haozevpn.wavenetaff.com/#/?code=DsIhwoFs",
+      "hostname": "haozevpn.wavenetaff.com",
+      "protocol": "http:",
+      "port": "80",
+      "inviteCode": "DsIhwoFs",
+      "staticFlags": [
+        "NON_HTTPS"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 308,
+        "location": "https://haozevpn.wavenetaff.com/",
+        "cert": null
+      }
+    },
+    {
+      "displayOrder": 31,
+      "name": "山海机场",
+      "trimmedName": "山海机场",
+      "excluded": false,
+      "registrationUrl": "https://shanhai.sbs/#/register?code=qVTbPfWP",
+      "hostname": "shanhai.sbs",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "qVTbPfWP",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 403,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "shanhai.me",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 22 22:21:05 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 32,
+      "name": "9云",
+      "trimmedName": "9云",
+      "excluded": false,
+      "registrationUrl": "https://daoyi.jiuyyq.com",
+      "hostname": "daoyi.jiuyyq.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": null,
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 302,
+        "location": "https://216.236.63.122/#/register?code=50Qzzzh8",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "daoyi.jiuyyq.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 27 12:08:02 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 33,
+      "name": "极速云",
+      "trimmedName": "极速云",
+      "excluded": false,
+      "registrationUrl": "https://tg.sintotgch.com/#/register?code=RENHYxqv",
+      "hostname": "tg.sintotgch.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "RENHYxqv",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "tg.sintotgch.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 15 03:55:24 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 34,
+      "name": "环球梯",
+      "trimmedName": "环球梯",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn01.huanqiutiaff.com/#/?code=2xpedcFa",
+      "hostname": "haozevpn01.huanqiutiaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "2xpedcFa",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.huanqiutiaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 08:03:58 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 35,
+      "name": "鲲鹏加速",
+      "trimmedName": "鲲鹏加速",
+      "excluded": false,
+      "registrationUrl": "https://kunpengjiasu.com/#/register?code=QAo8sMhc",
+      "hostname": "kunpengjiasu.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "QAo8sMhc",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "kunpengjiasu.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 20 11:49:27 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 36,
+      "name": "边界云加速器",
+      "trimmedName": "边界云加速器",
+      "excluded": false,
+      "registrationUrl": "https://www.bianjiecloud.com/r/6UQDZT",
+      "hostname": "www.bianjiecloud.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": null,
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 302,
+        "location": "https://www.bianjiecloud.com/register?ref=6UQDZT",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "bianjiecloud.com",
+          "issuerO": "Google Trust Services",
+          "validTo": "Jan 29 08:10:08 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 37,
+      "name": "神行加速",
+      "trimmedName": "神行加速",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn",
+      "hostname": "haozevpn01.shenxingaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "c2XNz7jn",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.shenxingaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 14 02:21:55 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 38,
+      "name": "灵猫",
+      "trimmedName": "灵猫",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn.civetaff.com/#/?code=1pboeliL",
+      "hostname": "haozevpn.civetaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "1pboeliL",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.civetaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  5 06:37:08 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 39,
+      "name": "闪电鼠",
+      "trimmedName": "闪电鼠",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn.shandianshuaff.com/#/?code=htqQLwdu",
+      "hostname": "haozevpn.shandianshuaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "htqQLwdu",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.shandianshuaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 13 20:46:57 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 40,
+      "name": "可达加速器",
+      "trimmedName": "可达加速器",
+      "excluded": false,
+      "registrationUrl": "https://1.mkd997.com/#/register?code=JgTY5JiT",
+      "hostname": "1.mkd997.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "JgTY5JiT",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "1.keda888.cn",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Mar  2 15:48:55 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 41,
+      "name": "大哥云",
+      "trimmedName": "大哥云",
+      "excluded": false,
+      "registrationUrl": "https://aff02.dgy02.com/#/register?code=T0q7hXMH",
+      "hostname": "aff02.dgy02.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "T0q7hXMH",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "dgy02.com",
+          "issuerO": "Google Trust Services",
+          "validTo": "Jan 30 12:23:30 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 42,
+      "name": "迅达VPN",
+      "trimmedName": "迅达VPN",
+      "excluded": false,
+      "registrationUrl": "https://rcyt.ascsgg.com/register?code=lfITU4zy",
+      "hostname": "rcyt.ascsgg.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "lfITU4zy",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "ascsgg.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Jan 20 12:37:43 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 43,
+      "name": "云界线",
+      "trimmedName": "云界线",
+      "excluded": false,
+      "registrationUrl": "https://yiyige163.yunjiexianaff.com/#/?code=cTclFZc7",
+      "hostname": "yiyige163.yunjiexianaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "cTclFZc7",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.yunjiexianaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 13 18:28:01 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 44,
+      "name": "微风网络",
+      "trimmedName": "微风网络",
+      "excluded": false,
+      "registrationUrl": "https://vip01.breezenetaff.com/#/?code=JxFsshSn",
+      "hostname": "vip01.breezenetaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "JxFsshSn",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.breezenetaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  4 04:49:44 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 45,
+      "name": "瞬云",
+      "trimmedName": "瞬云",
+      "excluded": false,
+      "registrationUrl": "https://ddd.jichang.best/#/register?code=o4I4kToe",
+      "hostname": "ddd.jichang.best",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "o4I4kToe",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 403,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "aaa.jichang.best",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 28 07:31:32 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 46,
+      "name": "云图",
+      "trimmedName": "云图",
+      "excluded": false,
+      "registrationUrl": "https://super.yuntujc.cc/#/register?code=qPHQtI9a",
+      "hostname": "super.yuntujc.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "qPHQtI9a",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "ytjcok.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 13 12:38:32 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 47,
+      "name": "青云梯",
+      "trimmedName": "青云梯",
+      "excluded": false,
+      "registrationUrl": "https://a09.qytaff02.cc/register?aff=FSYW2vrc",
+      "hostname": "a09.qytaff02.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "FSYW2vrc",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "qytaff02.cc",
+          "issuerO": "Google Trust Services",
+          "validTo": "Mar  4 14:28:17 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 48,
+      "name": "NICE加速",
+      "trimmedName": "NICE加速",
+      "excluded": false,
+      "registrationUrl": "https://yao.nicecc.cc/#/register?code=7nNS5xdG",
+      "hostname": "yao.nicecc.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "7nNS5xdG",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "nicecc.cc",
+          "issuerO": "Google Trust Services",
+          "validTo": "Jan 20 21:27:42 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 49,
+      "name": "寰宇云",
+      "trimmedName": "寰宇云",
+      "excluded": false,
+      "registrationUrl": "https://hyy.52kok.cn/#/register?code=K6h5VWw2",
+      "hostname": "hyy.52kok.cn",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "K6h5VWw2",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "hyy.52kok.cn",
+          "issuerO": "DigiCert Inc",
+          "validTo": "Feb 20 23:59:59 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 50,
+      "name": "无忧链接",
+      "trimmedName": "无忧链接",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn.fireflyaff.com/#/?code=XQ4fNPfi",
+      "hostname": "haozevpn.fireflyaff.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "XQ4fNPfi",
+      "staticFlags": [
+        "DUPLICATE_HOST(无忧链接,firefly)"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.fireflyaff.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  5 05:44:05 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 51,
+      "name": "飞鸟",
+      "trimmedName": "飞鸟",
+      "excluded": false,
+      "registrationUrl": "https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl",
+      "hostname": "fbinv02.fbaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "tKfsJoVl",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 301,
+        "location": "https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.fbaff.cc",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 28 00:52:00 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 52,
+      "name": "光速云",
+      "trimmedName": "光速云",
+      "excluded": false,
+      "registrationUrl": "https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL",
+      "hostname": "kjlq01.gsyvipaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "b1OTkTeL",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.gsyvipaff.cc",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb  5 07:40:46 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 53,
+      "name": "全球云",
+      "trimmedName": "全球云",
+      "excluded": false,
+      "registrationUrl": "https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4",
+      "hostname": "haozevpn.gcvipaff.cc",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "WRQJc2v4",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "haozevpn.gcvipaff.cc",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 17 13:12:02 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 54,
+      "name": "山水云",
+      "trimmedName": "山水云",
+      "excluded": false,
+      "registrationUrl": "https://47.86.34.254:5210/#/register?code=jkziWeb8",
+      "hostname": "47.86.34.254",
+      "protocol": "https:",
+      "port": "5210",
+      "inviteCode": "jkziWeb8",
+      "staticFlags": [
+        "BARE_IP",
+        "UNUSUAL_PORT_5210"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": null,
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 13 11:27:40 2026 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 55,
+      "name": "鲤云",
+      "trimmedName": "鲤云",
+      "excluded": false,
+      "registrationUrl": "https://ly888.liydl.com:8888/#/register?code=NQtRyXxd",
+      "hostname": "ly888.liydl.com",
+      "protocol": "https:",
+      "port": "8888",
+      "inviteCode": "NQtRyXxd",
+      "staticFlags": [
+        "UNUSUAL_PORT_8888"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "ly888.liydl.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 24 01:44:28 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 56,
+      "name": "极速cloud",
+      "trimmedName": "极速cloud",
+      "excluded": false,
+      "registrationUrl": "https://august.jsjc456789.com",
+      "hostname": "august.jsjc456789.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": null,
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 302,
+        "location": "https://191.101.132.80/#/register?code=41HODJrj",
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "august.jsjc456789.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Feb 23 15:19:06 2027 GMT"
+        }
+      }
+    },
+    {
+      "displayOrder": 57,
+      "name": "firefly",
+      "trimmedName": "firefly",
+      "excluded": false,
+      "registrationUrl": "http://haozevpn.fireflyaff.com/#/?code=t1Xo1DdU",
+      "hostname": "haozevpn.fireflyaff.com",
+      "protocol": "http:",
+      "port": "80",
+      "inviteCode": "t1Xo1DdU",
+      "staticFlags": [
+        "NON_HTTPS",
+        "DUPLICATE_HOST(无忧链接,firefly)"
+      ],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 308,
+        "location": "https://haozevpn.fireflyaff.com/",
+        "cert": null
+      }
+    },
+    {
+      "displayOrder": 58,
+      "name": "拼好连",
+      "trimmedName": "拼好连",
+      "excluded": false,
+      "registrationUrl": "https://sxzofrnamc.runwayhz.com/#/landing?code=A63zaSvx",
+      "hostname": "sxzofrnamc.runwayhz.com",
+      "protocol": "https:",
+      "port": "443",
+      "inviteCode": "A63zaSvx",
+      "staticFlags": [],
+      "liveProbe": {
+        "reachable": true,
+        "statusCode": 200,
+        "location": null,
+        "cert": {
+          "authorized": true,
+          "authorizationError": null,
+          "subjectCN": "*.runwayhz.com",
+          "issuerO": "Let's Encrypt",
+          "validTo": "Dec 23 08:13:13 2026 GMT"
+        }
+      }
+    }
+  ]
+}

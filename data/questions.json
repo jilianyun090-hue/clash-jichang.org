@@ -1,0 +1,1386 @@
+{
+  "topics": {
+    "basics": {
+      "slug": "basics",
+      "codeId": "FAQ-01",
+      "title": "基础概念与代理体系问答",
+      "description": "解释机场、VPN、梯子、订阅链接与自建节点的架构差异与适用场景。"
+    },
+    "clients": {
+      "slug": "clients",
+      "codeId": "FAQ-02",
+      "title": "客户端导入与设备限制问答",
+      "description": "涵盖 Clash Verge、Shadowrocket、v2rayN、Stash、Surge、sing-box 导入与设备并发规则。"
+    },
+    "protocols-lines": {
+      "slug": "protocols-lines",
+      "codeId": "FAQ-03",
+      "title": "节点地区、专线架构与测速统计问答",
+      "description": "解析 IPLC/IEPL/中转/直连区别、节点倍率计算、延迟与丢包测试方法。"
+    },
+    "pricing-billing": {
+      "slug": "pricing-billing",
+      "codeId": "FAQ-04",
+      "title": "计费周期、不限时包、试用与优惠码问答",
+      "description": "对比月付、季付、年付折算与按量不限时流量包，说明优惠码与试用局限。"
+    },
+    "streaming-ai": {
+      "slug": "streaming-ai",
+      "codeId": "FAQ-05",
+      "title": "AI 工具、流媒体解锁与出口 IP 问答",
+      "description": "说明 ChatGPT、Claude、Netflix、TikTok 对原生 IP、住宅 IP 与导出并发的风控机制。"
+    },
+    "troubleshooting": {
+      "slug": "troubleshooting",
+      "codeId": "FAQ-06",
+      "title": "连不上、订阅失效、跑路风险与避坑问答",
+      "description": "故障排查树：处理节点全红、订阅超时、订阅令牌保护与跑路应急预案。"
+    },
+    "selection-guides": {
+      "slug": "selection-guides",
+      "codeId": "FAQ-07",
+      "title": "榜单可信度、评估方法与站点索引规范问答",
+      "description": "说明第三方排行榜样本偏差、评测可信度判别及研究站点的对比结构。"
+    }
+  },
+  "groups": {
+    "basics": [
+      {
+        "id": "q-001",
+        "index": 1,
+        "topic": "basics",
+        "question": "机场是什么？",
+        "answer": "在中文代理语境中，“机场”指提供多地区、多协议代理节点订阅的服务商。与提供单一私有客户端的传统商业 VPN 不同，机场通常下发标准订阅链接（支持 Clash、Shadowrocket、sing-box 等客户端），由用户自行导入实现按域名或 IP 的规则分流。"
+      },
+      {
+        "id": "q-002",
+        "index": 2,
+        "topic": "basics",
+        "question": "机场和 VPN 有什么区别？",
+        "answer": "商业 VPN（如常见海外一键客户端）多以全局加密隧道接管设备全部流量；机场则偏重分发多协议代理订阅（SS/Trojan/VLESS/Hysteria2），配合本地分流规则可实现“境内直连、境外代理”，在访问国内网站时不损失本地带宽。"
+      },
+      {
+        "id": "q-003",
+        "index": 3,
+        "topic": "basics",
+        "question": "机场和梯子是一回事吗？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-004",
+        "index": 4,
+        "topic": "basics",
+        "question": "为什么很多人把机场叫做梯子？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-005",
+        "index": 5,
+        "topic": "basics",
+        "question": "科学上网工具是什么意思？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-006",
+        "index": 6,
+        "topic": "basics",
+        "question": "魔法上网工具是什么意思？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-011",
+        "index": 11,
+        "topic": "basics",
+        "question": "机场一般怎么使用？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-012",
+        "index": 12,
+        "topic": "basics",
+        "question": "机场订阅链接是什么？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-062",
+        "index": 62,
+        "topic": "basics",
+        "question": "机场可以长期使用吗？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-067",
+        "index": 67,
+        "topic": "basics",
+        "question": "稳定机场推荐看什么？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-101",
+        "index": 101,
+        "topic": "basics",
+        "question": "机场购买前要注意什么？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-111",
+        "index": 111,
+        "topic": "basics",
+        "question": "机场导航是什么？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-112",
+        "index": 112,
+        "topic": "basics",
+        "question": "梯子导航是什么？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-144",
+        "index": 144,
+        "topic": "basics",
+        "question": "机场和代理有什么区别？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-146",
+        "index": 146,
+        "topic": "basics",
+        "question": "机场订阅和代理软件是什么关系？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-147",
+        "index": 147,
+        "topic": "basics",
+        "question": "机场需要自己搭建吗？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-165",
+        "index": 165,
+        "topic": "basics",
+        "question": "机场官网入口怎么辨别真假？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-167",
+        "index": 167,
+        "topic": "basics",
+        "question": "机场购买后如何开始使用？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-168",
+        "index": 168,
+        "topic": "basics",
+        "question": "机场使用过程中需要注意什么？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      },
+      {
+        "id": "q-169",
+        "index": 169,
+        "topic": "basics",
+        "question": "机场长期使用怎么降低风险？",
+        "answer": "该问题涉及代理与跨境访问基础架构：机场负责提供多协议节点订阅，客户端负责本地规则分流，二者组合实现按需转发。选型前应先明确设备系统、月均流量与预算上限。"
+      }
+    ],
+    "clients": [
+      {
+        "id": "q-013",
+        "index": 13,
+        "topic": "clients",
+        "question": "机场订阅链接怎么导入 Clash？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-014",
+        "index": 14,
+        "topic": "clients",
+        "question": "机场订阅链接怎么导入 Shadowrocket？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-015",
+        "index": 15,
+        "topic": "clients",
+        "question": "机场订阅链接怎么导入 v2rayN？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-016",
+        "index": 16,
+        "topic": "clients",
+        "question": "机场订阅链接怎么导入 Stash？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-017",
+        "index": 17,
+        "topic": "clients",
+        "question": "机场订阅链接怎么导入 Quantumult X？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-018",
+        "index": 18,
+        "topic": "clients",
+        "question": "机场订阅链接怎么导入 sing-box？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-019",
+        "index": 19,
+        "topic": "clients",
+        "question": "Clash 机场推荐怎么选？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-020",
+        "index": 20,
+        "topic": "clients",
+        "question": "Shadowrocket 机场推荐怎么选？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-021",
+        "index": 21,
+        "topic": "clients",
+        "question": "小火箭机场推荐怎么选？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-022",
+        "index": 22,
+        "topic": "clients",
+        "question": "v2rayN 机场推荐怎么选？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-023",
+        "index": 23,
+        "topic": "clients",
+        "question": "安卓手机用什么机场客户端？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-024",
+        "index": 24,
+        "topic": "clients",
+        "question": "iPhone 用什么机场客户端？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-025",
+        "index": 25,
+        "topic": "clients",
+        "question": "Windows 电脑怎么用机场？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-026",
+        "index": 26,
+        "topic": "clients",
+        "question": "Mac 电脑怎么用机场？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-046",
+        "index": 46,
+        "topic": "clients",
+        "question": "Clash 导入订阅失败怎么办？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-047",
+        "index": 47,
+        "topic": "clients",
+        "question": "Shadowrocket 导入订阅失败怎么办？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-126",
+        "index": 126,
+        "topic": "clients",
+        "question": "机场在线设备数是什么意思？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-127",
+        "index": 127,
+        "topic": "clients",
+        "question": "机场限制设备数量吗？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-128",
+        "index": 128,
+        "topic": "clients",
+        "question": "机场可以多人共用吗？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-129",
+        "index": 129,
+        "topic": "clients",
+        "question": "机场共享账号安全吗？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-131",
+        "index": 131,
+        "topic": "clients",
+        "question": "机场订阅链接可以分享给别人吗？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-133",
+        "index": 133,
+        "topic": "clients",
+        "question": "机场是否支持 Clash Verge？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-134",
+        "index": 134,
+        "topic": "clients",
+        "question": "机场是否支持 Clash Meta？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-135",
+        "index": 135,
+        "topic": "clients",
+        "question": "机场是否支持 Mihomo？",
+        "answer": "不同平台客户端在内核协议支持、TUN 虚拟网卡能力与订阅格式兼容上存在差异。桌面端推荐维护活跃的 Mihomo（Clash Verge Rev）或 v2rayN/sing-box，移动端按系统选用对应官方渠道正版工具，并注意设备并发限制与令牌保护。"
+      },
+      {
+        "id": "q-136",
+        "index": 136,
+        "topic": "clients",
+        "question": "机场是否支持 Shadowrocket？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-137",
+        "index": 137,
+        "topic": "clients",
+        "question": "机场是否支持 Quantumult X？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-138",
+        "index": 138,
+        "topic": "clients",
+        "question": "机场是否支持 Surge？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-139",
+        "index": 139,
+        "topic": "clients",
+        "question": "机场是否支持 Stash？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-140",
+        "index": 140,
+        "topic": "clients",
+        "question": "机场是否支持 v2rayN？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-141",
+        "index": 141,
+        "topic": "clients",
+        "question": "机场是否支持 v2rayNG？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-142",
+        "index": 142,
+        "topic": "clients",
+        "question": "机场是否支持 sing-box？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-143",
+        "index": 143,
+        "topic": "clients",
+        "question": "机场是否支持 Hiddify？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      }
+    ],
+    "protocols-lines": [
+      {
+        "id": "q-027",
+        "index": 27,
+        "topic": "protocols-lines",
+        "question": "机场节点是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-029",
+        "index": 29,
+        "topic": "protocols-lines",
+        "question": "机场节点延迟怎么看？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-030",
+        "index": 30,
+        "topic": "protocols-lines",
+        "question": "机场节点速度怎么看？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-031",
+        "index": 31,
+        "topic": "protocols-lines",
+        "question": "机场节点越多越好吗？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-032",
+        "index": 32,
+        "topic": "protocols-lines",
+        "question": "机场节点地区怎么选？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-033",
+        "index": 33,
+        "topic": "protocols-lines",
+        "question": "香港节点适合什么场景？",
+        "answer": "节点地区选择需匹配物理距离与目标业务地区政策：港/台/日/新物理距离近、延迟通常较低，适合日常高频检索与开发文档访问；美区/欧区延迟略高，但常用于特定区域 AI 工具或本土流媒体版权库。注意香港地区并不在部分 AI 服务商的官方支持列表内。"
+      },
+      {
+        "id": "q-034",
+        "index": 34,
+        "topic": "protocols-lines",
+        "question": "台湾节点适合什么场景？",
+        "answer": "节点地区选择需匹配物理距离与目标业务地区政策：港/台/日/新物理距离近、延迟通常较低，适合日常高频检索与开发文档访问；美区/欧区延迟略高，但常用于特定区域 AI 工具或本土流媒体版权库。注意香港地区并不在部分 AI 服务商的官方支持列表内。"
+      },
+      {
+        "id": "q-035",
+        "index": 35,
+        "topic": "protocols-lines",
+        "question": "日本节点适合什么场景？",
+        "answer": "节点地区选择需匹配物理距离与目标业务地区政策：港/台/日/新物理距离近、延迟通常较低，适合日常高频检索与开发文档访问；美区/欧区延迟略高，但常用于特定区域 AI 工具或本土流媒体版权库。注意香港地区并不在部分 AI 服务商的官方支持列表内。"
+      },
+      {
+        "id": "q-036",
+        "index": 36,
+        "topic": "protocols-lines",
+        "question": "新加坡节点适合什么场景？",
+        "answer": "节点地区选择需匹配物理距离与目标业务地区政策：港/台/日/新物理距离近、延迟通常较低，适合日常高频检索与开发文档访问；美区/欧区延迟略高，但常用于特定区域 AI 工具或本土流媒体版权库。注意香港地区并不在部分 AI 服务商的官方支持列表内。"
+      },
+      {
+        "id": "q-037",
+        "index": 37,
+        "topic": "protocols-lines",
+        "question": "美国节点适合什么场景？",
+        "answer": "节点地区选择需匹配物理距离与目标业务地区政策：港/台/日/新物理距离近、延迟通常较低，适合日常高频检索与开发文档访问；美区/欧区延迟略高，但常用于特定区域 AI 工具或本土流媒体版权库。注意香港地区并不在部分 AI 服务商的官方支持列表内。"
+      },
+      {
+        "id": "q-068",
+        "index": 68,
+        "topic": "protocols-lines",
+        "question": "专线机场是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-069",
+        "index": 69,
+        "topic": "protocols-lines",
+        "question": "IPLC 机场是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-070",
+        "index": 70,
+        "topic": "protocols-lines",
+        "question": "IEPL 机场是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-071",
+        "index": 71,
+        "topic": "protocols-lines",
+        "question": "中转机场是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-072",
+        "index": 72,
+        "topic": "protocols-lines",
+        "question": "直连机场是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-073",
+        "index": 73,
+        "topic": "protocols-lines",
+        "question": "专线机场和中转机场哪个好？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-074",
+        "index": 74,
+        "topic": "protocols-lines",
+        "question": "IPLC 和 IEPL 有什么区别？",
+        "answer": "IPLC（国际专线租用电路）与 IEPL（国际以太网专线）均属于跨境点对点内网传输电路，不经普通公网国际出口拥塞路由；IEPL 基于以太网封装在弹性带宽调度上更常见。普通用户无法从面板文字直接验证底层电路真伪，须结合晚高峰丢包与延迟分位数核查。"
+      },
+      {
+        "id": "q-075",
+        "index": 75,
+        "topic": "protocols-lines",
+        "question": "直连机场和中转机场有什么区别？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-076",
+        "index": 76,
+        "topic": "protocols-lines",
+        "question": "专线机场为什么更贵？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-077",
+        "index": 77,
+        "topic": "protocols-lines",
+        "question": "普通用户有必要买专线机场吗？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-145",
+        "index": 145,
+        "topic": "protocols-lines",
+        "question": "机场和节点订阅有什么区别？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-148",
+        "index": 148,
+        "topic": "protocols-lines",
+        "question": "自建节点和买机场哪个好？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-157",
+        "index": 157,
+        "topic": "protocols-lines",
+        "question": "机场延迟低就一定快吗？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-158",
+        "index": 158,
+        "topic": "protocols-lines",
+        "question": "机场速度快就一定稳定吗？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-159",
+        "index": 159,
+        "topic": "protocols-lines",
+        "question": "机场节点丢包是什么意思？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-160",
+        "index": 160,
+        "topic": "protocols-lines",
+        "question": "机场测速怎么看才准确？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      },
+      {
+        "id": "q-162",
+        "index": 162,
+        "topic": "protocols-lines",
+        "question": "机场测速结果和实际体验为什么不一样？",
+        "answer": "线路质量由境内接入运营商路由、跨境传输方式（直连/BGP中转/IPLC/IEPL专线）以及晚高峰并发负载共同决定。评估时应关注 P95 延迟分位数与丢包率，而非单次静态 Ping 数值。"
+      }
+    ],
+    "pricing-billing": [
+      {
+        "id": "q-028",
+        "index": 28,
+        "topic": "pricing-billing",
+        "question": "机场节点倍率是什么意思？",
+        "answer": "节点倍率决定消耗 1GB 真实流量在套餐账户中扣除的额度：1.0x 表示按实际流量 1:1 扣除；若某节点标注 2.0x 或 3.0x，则实际 100GB 套餐在该节点下仅相当于 50GB 或 33.3GB 可用流量。可使用本站「套餐对照与倍率计算器」换算真实单 GB 成本。"
+      },
+      {
+        "id": "q-049",
+        "index": 49,
+        "topic": "pricing-billing",
+        "question": "机场流量用完了怎么办？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-050",
+        "index": 50,
+        "topic": "pricing-billing",
+        "question": "机场流量每月会重置吗？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-051",
+        "index": 51,
+        "topic": "pricing-billing",
+        "question": "机场流量倍率怎么计算？",
+        "answer": "节点倍率决定消耗 1GB 真实流量在套餐账户中扣除的额度：1.0x 表示按实际流量 1:1 扣除；若某节点标注 2.0x 或 3.0x，则实际 100GB 套餐在该节点下仅相当于 50GB 或 33.3GB 可用流量。可使用本站「套餐对照与倍率计算器」换算真实单 GB 成本。"
+      },
+      {
+        "id": "q-052",
+        "index": 52,
+        "topic": "pricing-billing",
+        "question": "机场套餐里的 100G 够用吗？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-053",
+        "index": 53,
+        "topic": "pricing-billing",
+        "question": "小流量用户适合买什么机场？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-054",
+        "index": 54,
+        "topic": "pricing-billing",
+        "question": "大流量用户适合买什么机场？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-055",
+        "index": 55,
+        "topic": "pricing-billing",
+        "question": "按量计费机场适合哪些人？",
+        "answer": "不限时（按量计费）套餐只限制总流量池（如 100GB–600GB）而不设定每月清零日期，适合月均消耗低于 20GB 的轻度用户或用作主用月付机场的容灾备份。仍须注意服务商存续风险及单节点倍率消耗。"
+      },
+      {
+        "id": "q-056",
+        "index": 56,
+        "topic": "pricing-billing",
+        "question": "不限时机场是什么意思？",
+        "answer": "不限时（按量计费）套餐只限制总流量池（如 100GB–600GB）而不设定每月清零日期，适合月均消耗低于 20GB 的轻度用户或用作主用月付机场的容灾备份。仍须注意服务商存续风险及单节点倍率消耗。"
+      },
+      {
+        "id": "q-057",
+        "index": 57,
+        "topic": "pricing-billing",
+        "question": "不限时机场和月付机场哪个好？",
+        "answer": "不限时（按量计费）套餐只限制总流量池（如 100GB–600GB）而不设定每月清零日期，适合月均消耗低于 20GB 的轻度用户或用作主用月付机场的容灾备份。仍须注意服务商存续风险及单节点倍率消耗。"
+      },
+      {
+        "id": "q-058",
+        "index": 58,
+        "topic": "pricing-billing",
+        "question": "月付机场适合哪些用户？",
+        "answer": "新购任何未知网络环境兼容性的服务时，应优先选择单月付做跨时段实测；部分特惠年付包（如折合 ¥7–¥10/月）虽然均摊单价低，但提前锁定 12 个月资金且多数不可按剩余天数退款，务必核对服务条款后再做长周期决策。"
+      },
+      {
+        "id": "q-059",
+        "index": 59,
+        "topic": "pricing-billing",
+        "question": "季付机场划算吗？",
+        "answer": "新购任何未知网络环境兼容性的服务时，应优先选择单月付做跨时段实测；部分特惠年付包（如折合 ¥7–¥10/月）虽然均摊单价低，但提前锁定 12 个月资金且多数不可按剩余天数退款，务必核对服务条款后再做长周期决策。"
+      },
+      {
+        "id": "q-060",
+        "index": 60,
+        "topic": "pricing-billing",
+        "question": "年付机场值得买吗？",
+        "answer": "新购任何未知网络环境兼容性的服务时，应优先选择单月付做跨时段实测；部分特惠年付包（如折合 ¥7–¥10/月）虽然均摊单价低，但提前锁定 12 个月资金且多数不可按剩余天数退款，务必核对服务条款后再做长周期决策。"
+      },
+      {
+        "id": "q-061",
+        "index": 61,
+        "topic": "pricing-billing",
+        "question": "机场买月付还是年付？",
+        "answer": "新购任何未知网络环境兼容性的服务时，应优先选择单月付做跨时段实测；部分特惠年付包（如折合 ¥7–¥10/月）虽然均摊单价低，但提前锁定 12 个月资金且多数不可按剩余天数退款，务必核对服务条款后再做长周期决策。"
+      },
+      {
+        "id": "q-063",
+        "index": 63,
+        "topic": "pricing-billing",
+        "question": "便宜机场靠谱吗？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-064",
+        "index": 64,
+        "topic": "pricing-billing",
+        "question": "低价机场有什么风险？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-065",
+        "index": 65,
+        "topic": "pricing-billing",
+        "question": "便宜机场推荐看哪些指标？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-066",
+        "index": 66,
+        "topic": "pricing-billing",
+        "question": "高性价比机场怎么判断？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-095",
+        "index": 95,
+        "topic": "pricing-billing",
+        "question": "机场优惠码在哪里找？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-096",
+        "index": 96,
+        "topic": "pricing-billing",
+        "question": "机场折扣码怎么用？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-097",
+        "index": 97,
+        "topic": "pricing-billing",
+        "question": "机场优惠活动靠谱吗？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-098",
+        "index": 98,
+        "topic": "pricing-billing",
+        "question": "免费试用机场安全吗？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-099",
+        "index": 99,
+        "topic": "pricing-billing",
+        "question": "一元试用机场值得买吗？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-100",
+        "index": 100,
+        "topic": "pricing-billing",
+        "question": "机场试用应该测试什么？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      },
+      {
+        "id": "q-125",
+        "index": 125,
+        "topic": "pricing-billing",
+        "question": "机场套餐名字怎么看？",
+        "answer": "套餐对比须统一口径：将年付折算价与单月付价格分开标注，再结合节点倍率计算有效单 GB 成本，并核对优惠码是否限定首单或排除特惠套餐。"
+      }
+    ],
+    "streaming-ai": [
+      {
+        "id": "q-078",
+        "index": 78,
+        "topic": "streaming-ai",
+        "question": "机场能解锁 Netflix 吗？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-079",
+        "index": 79,
+        "topic": "streaming-ai",
+        "question": "机场能解锁 Disney+ 吗？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-080",
+        "index": 80,
+        "topic": "streaming-ai",
+        "question": "机场能看 YouTube 吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-081",
+        "index": 81,
+        "topic": "streaming-ai",
+        "question": "机场能用 TikTok 吗？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-082",
+        "index": 82,
+        "topic": "streaming-ai",
+        "question": "机场能用 ChatGPT 吗？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-083",
+        "index": 83,
+        "topic": "streaming-ai",
+        "question": "机场能用 Gemini 吗？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-084",
+        "index": 84,
+        "topic": "streaming-ai",
+        "question": "机场能用 Claude 吗？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-085",
+        "index": 85,
+        "topic": "streaming-ai",
+        "question": "ChatGPT 机场推荐怎么选？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-086",
+        "index": 86,
+        "topic": "streaming-ai",
+        "question": "流媒体解锁机场怎么选？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-087",
+        "index": 87,
+        "topic": "streaming-ai",
+        "question": "Netflix 机场推荐看什么？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-088",
+        "index": 88,
+        "topic": "streaming-ai",
+        "question": "TikTok 机场推荐看什么？",
+        "answer": "目标服务能否正常访问取决于三个变量：1) 出口 IP 所属地区是否在服务支持名单内；2) 该出口 IP 的 ASN 类型与当前并发人数是否触发风控；3) 本地客户端 DNS 与 WebRTC 是否泄露真实地理或非预期地区信息。任何服务商的解锁状态均会随时间变化，以实时验证为准。"
+      },
+      {
+        "id": "q-089",
+        "index": 89,
+        "topic": "streaming-ai",
+        "question": "机场原生 IP 是什么意思？",
+        "answer": "原生 IP 指 IP 地址在注册数据库（Whois/RIR）中的国家归属与实际服务器所在机房一致；住宅 IP（家宽 ISP）指 ASN 归属于当地居民宽带运营商而非云厂商机房。两者都能减少部分流媒体或 AI 平台的风控拦截，但机场标注需结合出口 ASN 工具实查且不保证永久有效。"
+      },
+      {
+        "id": "q-090",
+        "index": 90,
+        "topic": "streaming-ai",
+        "question": "原生 IP 机场有什么用？",
+        "answer": "原生 IP 指 IP 地址在注册数据库（Whois/RIR）中的国家归属与实际服务器所在机房一致；住宅 IP（家宽 ISP）指 ASN 归属于当地居民宽带运营商而非云厂商机房。两者都能减少部分流媒体或 AI 平台的风控拦截，但机场标注需结合出口 ASN 工具实查且不保证永久有效。"
+      },
+      {
+        "id": "q-091",
+        "index": 91,
+        "topic": "streaming-ai",
+        "question": "机场住宅 IP 是什么意思？",
+        "answer": "原生 IP 指 IP 地址在注册数据库（Whois/RIR）中的国家归属与实际服务器所在机房一致；住宅 IP（家宽 ISP）指 ASN 归属于当地居民宽带运营商而非云厂商机房。两者都能减少部分流媒体或 AI 平台的风控拦截，但机场标注需结合出口 ASN 工具实查且不保证永久有效。"
+      },
+      {
+        "id": "q-092",
+        "index": 92,
+        "topic": "streaming-ai",
+        "question": "机场动态 IP 和静态 IP 有什么区别？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-093",
+        "index": 93,
+        "topic": "streaming-ai",
+        "question": "机场为什么有些节点不能看流媒体？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-094",
+        "index": 94,
+        "topic": "streaming-ai",
+        "question": "机场为什么有些节点不能用 AI 工具？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-149",
+        "index": 149,
+        "topic": "streaming-ai",
+        "question": "机场适合外贸用户吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-150",
+        "index": 150,
+        "topic": "streaming-ai",
+        "question": "机场适合留学生吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-151",
+        "index": 151,
+        "topic": "streaming-ai",
+        "question": "机场适合程序员吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-152",
+        "index": 152,
+        "topic": "streaming-ai",
+        "question": "机场适合跨境电商吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-153",
+        "index": 153,
+        "topic": "streaming-ai",
+        "question": "机场适合刷短视频吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-154",
+        "index": 154,
+        "topic": "streaming-ai",
+        "question": "机场适合看流媒体吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-155",
+        "index": 155,
+        "topic": "streaming-ai",
+        "question": "机场适合打游戏吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      },
+      {
+        "id": "q-156",
+        "index": 156,
+        "topic": "streaming-ai",
+        "question": "游戏加速能用机场吗？",
+        "answer": "流媒体与 AI 应用访问受出口地区政策、ASN 类别（数据中心 vs 住宅宽带）及共享 IP 并发密度制约。建议结合「需求匹配矩阵」筛选标注对应支持的候选，并在首次购买时用月付验证当前可用性。"
+      }
+    ],
+    "troubleshooting": [
+      {
+        "id": "q-038",
+        "index": 38,
+        "topic": "troubleshooting",
+        "question": "机场晚高峰卡顿正常吗？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-039",
+        "index": 39,
+        "topic": "troubleshooting",
+        "question": "机场晚高峰卡怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-040",
+        "index": 40,
+        "topic": "troubleshooting",
+        "question": "机场为什么白天快晚上慢？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-041",
+        "index": 41,
+        "topic": "troubleshooting",
+        "question": "机场速度慢是什么原因？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-042",
+        "index": 42,
+        "topic": "troubleshooting",
+        "question": "机场连不上是什么原因？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-043",
+        "index": 43,
+        "topic": "troubleshooting",
+        "question": "机场订阅链接失效怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-044",
+        "index": 44,
+        "topic": "troubleshooting",
+        "question": "机场节点全红怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-045",
+        "index": 45,
+        "topic": "troubleshooting",
+        "question": "机场显示超时怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-048",
+        "index": 48,
+        "topic": "troubleshooting",
+        "question": "v2rayN 连接失败怎么办？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-102",
+        "index": 102,
+        "topic": "troubleshooting",
+        "question": "机场跑路是什么意思？",
+        "answer": "“跑路”指服务商停止运维、关闭官网或节点全面失联且未退还剩余预付费用（如本站风险记录中的奈云已在 2026-06 确认失联）。降低风险的核心手段是：新手优先月付测试、不囤积超长周期预付款、将核心订阅与备用按量包分散在独立主体，并开启「备用地址/防失联页」存档。"
+      },
+      {
+        "id": "q-103",
+        "index": 103,
+        "topic": "troubleshooting",
+        "question": "怎么判断机场会不会跑路？",
+        "answer": "“跑路”指服务商停止运维、关闭官网或节点全面失联且未退还剩余预付费用（如本站风险记录中的奈云已在 2026-06 确认失联）。降低风险的核心手段是：新手优先月付测试、不囤积超长周期预付款、将核心订阅与备用按量包分散在独立主体，并开启「备用地址/防失联页」存档。"
+      },
+      {
+        "id": "q-104",
+        "index": 104,
+        "topic": "troubleshooting",
+        "question": "机场官网打不开怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-105",
+        "index": 105,
+        "topic": "troubleshooting",
+        "question": "机场客服联系不上怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-106",
+        "index": 106,
+        "topic": "troubleshooting",
+        "question": "机场订阅突然不能用了怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-107",
+        "index": 107,
+        "topic": "troubleshooting",
+        "question": "机场被封了怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-108",
+        "index": 108,
+        "topic": "troubleshooting",
+        "question": "机场换域名怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-109",
+        "index": 109,
+        "topic": "troubleshooting",
+        "question": "机场公告在哪里看？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-110",
+        "index": 110,
+        "topic": "troubleshooting",
+        "question": "机场备用官网有什么用？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-123",
+        "index": 123,
+        "topic": "troubleshooting",
+        "question": "机场推荐里常见的坑有哪些？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-124",
+        "index": 124,
+        "topic": "troubleshooting",
+        "question": "机场新手最容易踩哪些坑？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-130",
+        "index": 130,
+        "topic": "troubleshooting",
+        "question": "机场账号被封是什么原因？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-132",
+        "index": 132,
+        "topic": "troubleshooting",
+        "question": "机场订阅链接泄露怎么办？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-166",
+        "index": 166,
+        "topic": "troubleshooting",
+        "question": "机场备用地址怎么保存？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-174",
+        "index": 174,
+        "topic": "troubleshooting",
+        "question": "某个机场打不开时可以换什么？",
+        "answer": "排查连接故障应遵循自底向上顺序：首先排除本地 Wi-Fi 丢包与系统时间偏差，其次核对订阅链接有效性（防止令牌过期或订阅域名本身被代理卡死），最后切换客户端 DNS 模式（Fake-IP/Redir-Host）或调整 TUN MTU。"
+      },
+      {
+        "id": "q-175",
+        "index": 175,
+        "topic": "troubleshooting",
+        "question": "某个机场跑路后怎么处理？",
+        "answer": "“跑路”指服务商停止运维、关闭官网或节点全面失联且未退还剩余预付费用（如本站风险记录中的奈云已在 2026-06 确认失联）。降低风险的核心手段是：新手优先月付测试、不囤积超长周期预付款、将核心订阅与备用按量包分散在独立主体，并开启「备用地址/防失联页」存档。"
+      }
+    ],
+    "selection-guides": [
+      {
+        "id": "q-007",
+        "index": 7,
+        "topic": "selection-guides",
+        "question": "机场推荐应该看哪些因素？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-008",
+        "index": 8,
+        "topic": "selection-guides",
+        "question": "2026 年还有稳定机场推荐吗？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-009",
+        "index": 9,
+        "topic": "selection-guides",
+        "question": "新手怎么选择机场？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-010",
+        "index": 10,
+        "topic": "selection-guides",
+        "question": "机场适合新手使用吗？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-113",
+        "index": 113,
+        "topic": "selection-guides",
+        "question": "机场排行榜靠谱吗？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-114",
+        "index": 114,
+        "topic": "selection-guides",
+        "question": "机场天梯榜靠谱吗？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-115",
+        "index": 115,
+        "topic": "selection-guides",
+        "question": "2026 机场天梯榜怎么排名？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-116",
+        "index": 116,
+        "topic": "selection-guides",
+        "question": "机场推荐榜单应该看哪些维度？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-117",
+        "index": 117,
+        "topic": "selection-guides",
+        "question": "机场评测文章可信吗？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-118",
+        "index": 118,
+        "topic": "selection-guides",
+        "question": "机场推荐知乎可信吗？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-119",
+        "index": 119,
+        "topic": "selection-guides",
+        "question": "机场推荐 GitHub 可信吗？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-120",
+        "index": 120,
+        "topic": "selection-guides",
+        "question": "机场推荐 Reddit 可信吗？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-121",
+        "index": 121,
+        "topic": "selection-guides",
+        "question": "机场评测应该看速度还是稳定性？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-122",
+        "index": 122,
+        "topic": "selection-guides",
+        "question": "机场评测应该看价格还是线路？",
+        "answer": "第三方榜单与社区帖子常存在样本偏差（仅收录有联盟返佣的服务、或未区分年付折算与单月付口径、或缺少测试时段与本地运营商基线）。可信的评估必须披露商业合作位置、保留原始冲突记录并区分「参考资料整理」与「可复现实测」。"
+      },
+      {
+        "id": "q-161",
+        "index": 161,
+        "topic": "selection-guides",
+        "question": "机场测速软件可信吗？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-163",
+        "index": 163,
+        "topic": "selection-guides",
+        "question": "机场推荐页面应该怎么对比套餐？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-164",
+        "index": 164,
+        "topic": "selection-guides",
+        "question": "机场品牌页应该看哪些信息？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-170",
+        "index": 170,
+        "topic": "selection-guides",
+        "question": "机场推荐 2026 应该怎么更新？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-171",
+        "index": 171,
+        "topic": "selection-guides",
+        "question": "机场相关内容为什么需要经常更新？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-172",
+        "index": 172,
+        "topic": "selection-guides",
+        "question": "机场品牌词落地页应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-173",
+        "index": 173,
+        "topic": "selection-guides",
+        "question": "机场替代推荐是什么意思？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-176",
+        "index": 176,
+        "topic": "selection-guides",
+        "question": "机场导航页应该收录哪些内容？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-177",
+        "index": 177,
+        "topic": "selection-guides",
+        "question": "梯子推荐页应该解决哪些问题？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-178",
+        "index": 178,
+        "topic": "selection-guides",
+        "question": "科学上网工具推荐页应该写什么？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-179",
+        "index": 179,
+        "topic": "selection-guides",
+        "question": "魔法上网工具推荐页应该写什么？",
+        "answer": "选择服务应结合本地运营商（电信/联通/移动）、常用客户端生态与预算容错率，避免轻信夸大宣传或无依据的排名数字，以多维度客观参数与核验记录为准。"
+      },
+      {
+        "id": "q-180",
+        "index": 180,
+        "topic": "selection-guides",
+        "question": "机场优惠码页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-181",
+        "index": 181,
+        "topic": "selection-guides",
+        "question": "免费试用机场页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-182",
+        "index": 182,
+        "topic": "selection-guides",
+        "question": "按量计费机场页面应该写哪些问题？",
+        "answer": "不限时（按量计费）套餐只限制总流量池（如 100GB–600GB）而不设定每月清零日期，适合月均消耗低于 20GB 的轻度用户或用作主用月付机场的容灾备份。仍须注意服务商存续风险及单节点倍率消耗。"
+      },
+      {
+        "id": "q-183",
+        "index": 183,
+        "topic": "selection-guides",
+        "question": "便宜机场推荐页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-184",
+        "index": 184,
+        "topic": "selection-guides",
+        "question": "稳定机场推荐页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-185",
+        "index": 185,
+        "topic": "selection-guides",
+        "question": "专线机场推荐页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-186",
+        "index": 186,
+        "topic": "selection-guides",
+        "question": "Clash 机场推荐页面应该写哪些问题？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-187",
+        "index": 187,
+        "topic": "selection-guides",
+        "question": "Shadowrocket 机场推荐页面应该写哪些问题？",
+        "answer": "操作流程分为三步：1) 确认所用客户端内核支持的协议（例如 VLESS/Hysteria2 需 Mihomo、sing-box 或新版 Shadowrocket）；2) 在安全 HTTPS 环境下复制完整订阅链接（勿泄露含 Token 的 URL）；3) 若导入失败，检查系统时间校准、User-Agent 兼容及本地代理回环冲突。详见客户端专题页。"
+      },
+      {
+        "id": "q-188",
+        "index": 188,
+        "topic": "selection-guides",
+        "question": "2026 梯子推荐页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      },
+      {
+        "id": "q-189",
+        "index": 189,
+        "topic": "selection-guides",
+        "question": "2026 机场推荐页面应该写哪些问题？",
+        "answer": "高可用且对搜索引擎/AI 友好的专题页面应包含：1) 首屏直接回答核心问题的事实摘要；2) 明确标明数据口径、统计周期与价格折算条件的对比矩阵；3) 商业披露与风险警示（如高危/已跑路隔离）；4) 相关排障路径与可核查参考来源。"
+      }
+    ]
+  },
+  "total": 189
+}

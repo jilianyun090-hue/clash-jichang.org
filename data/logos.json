@@ -1,0 +1,153 @@
+[
+  {
+    "name": "瞬云",
+    "url": "https://i.ibb.co/DHLgNf1d/Gemini-Generated-Image-7oufv07oufv07ouf-1.png",
+    "status": "applied_local",
+    "slug": "shunyun",
+    "localPath": "/logos/shunyun.png",
+    "applied": true,
+    "bytes": 1110735
+  },
+  {
+    "name": "寰宇云",
+    "url": "https://i.ibb.co/wrhvStSP/Gemini-Generated-Image-8su9c18su9c18su9-1.png",
+    "status": "applied_local",
+    "note": "从原始拼接字段拆出",
+    "slug": "huanyuyun",
+    "localPath": "/logos/huanyuyun.png",
+    "bytes": 1186853,
+    "applied": true
+  },
+  {
+    "name": "极连云",
+    "url": "https://i.ibb.co/5XvXTMxR/photo-2025-12-14-16-40-25.jpg",
+    "status": "applied_local",
+    "slug": "jilianyun",
+    "localPath": "/logos/jilianyun.jpg",
+    "bytes": 63820,
+    "applied": true
+  },
+  {
+    "name": "光年梯",
+    "url": "https://i.ibb.co/Gv8rp8rk/photo-2026-04-15-13-24-38.jpg",
+    "status": "applied_local",
+    "slug": "guangnianti",
+    "localPath": "/logos/guangnianti.jpg",
+    "bytes": 68513,
+    "applied": true
+  },
+  {
+    "name": "极速云",
+    "url": "https://i.ibb.co/qF3fTyK4/jisu-LOGO.png",
+    "status": "applied_local",
+    "note": "从原始拼接字段拆出",
+    "slug": "jisuyun",
+    "localPath": "/logos/jisuyun.png",
+    "bytes": 80289,
+    "applied": true
+  },
+  {
+    "name": "全球云",
+    "url": "https://i.ibb.co/4Zzh2Qk6/image.png",
+    "status": "applied_local",
+    "note": "从原始拼接字段拆出",
+    "slug": "quanqiuyun",
+    "localPath": "/logos/quanqiuyun.png",
+    "bytes": 670207,
+    "applied": true
+  },
+  {
+    "name": "光速云",
+    "url": "https://i.ibb.co/FkYmVdyN/logo.jpg",
+    "status": "applied_local",
+    "slug": "guangsuyun",
+    "localPath": "/logos/guangsuyun.jpg",
+    "bytes": 40471,
+    "applied": true
+  },
+  {
+    "name": "山海",
+    "url": "https://ibb.co/dsVwTgx2",
+    "status": "pending_permission",
+    "note": "从原始拼接字段拆出；页面链接非直链",
+    "slug": "shanhai",
+    "localPath": null,
+    "applied": false,
+    "reason": "高危/跑路或非图片直链，沿用SVG徽标"
+  },
+  {
+    "name": "奈云",
+    "url": "https://i.ibb.co/RTB2cqwW/image.png",
+    "status": "pending_permission",
+    "note": "从原始拼接字段拆出；品牌已跑路",
+    "slug": "naiyun",
+    "localPath": null,
+    "applied": false,
+    "reason": "高危/跑路或非图片直链，沿用SVG徽标"
+  },
+  {
+    "name": "隐云",
+    "url": "https://i.ibb.co/FCC7ptp/logo.webp",
+    "status": "pending_permission",
+    "note": "高危预警品牌",
+    "slug": "yinyun",
+    "localPath": null,
+    "applied": false,
+    "reason": "高危/跑路或非图片直链，沿用SVG徽标"
+  },
+  {
+    "name": "edge-x",
+    "url": "https://i.ibb.co/F4VvFN55/edge.jpg",
+    "status": "applied_local",
+    "slug": "edge-x",
+    "localPath": "/logos/edge-x.jpg",
+    "bytes": 16407,
+    "applied": true
+  },
+  {
+    "name": "lizione",
+    "url": "https://i.ibb.co/PGkmP1rg/lizione.jpg",
+    "status": "applied_local",
+    "slug": "lizione",
+    "localPath": "/logos/lizione.jpg",
+    "bytes": 14073,
+    "applied": true
+  },
+  {
+    "name": "山水云",
+    "url": "https://i.ibb.co/LD8J8vN2/image.jpg",
+    "status": "applied_local",
+    "slug": "shanshuiyun",
+    "localPath": "/logos/shanshuiyun.jpg",
+    "bytes": 62091,
+    "applied": true
+  },
+  {
+    "name": "可达加速器",
+    "url": "https://i.ibb.co/DBnJmbc/image.jpg",
+    "status": "applied_local",
+    "slug": "keda",
+    "localPath": "/logos/keda.jpg",
+    "bytes": 59962,
+    "applied": true
+  },
+  {
+    "name": "迅达vpn",
+    "url": "https://i.ibb.co/Sw0nyMS8/image.jpg",
+    "status": "applied_local",
+    "slug": "xunda-vpn",
+    "localPath": "/logos/xunda-vpn.jpg",
+    "bytes": 5808,
+    "applied": true
+  },
+  {
+    "name": "边界云",
+    "url": "https://i.ibb.co/RpffcYng/image.jpg",
+    "status": "applied_local",
+    "note": "从原始拼接字段拆出",
+    "slug": "bianjieyun",
+    "localPath": "/logos/bianjieyun.jpg",
+    "bytes": 607141,
+    "applied": true
+  }
+]

@@ -1,0 +1,51 @@
+:root {
+  /* ROUTE LAB 核心色板（严格遵循 V3 视觉规范） */
+  --rl-pine-deep: #103D35;
+  --rl-lemon: #D8F451;
+  --rl-lemon-ink: #182621;
+  --rl-mist: #F6F8F3;
+  --rl-surface: #FFFFFF;
+  --rl-surface-alt: #EDF3EE;
+  --rl-ink: #182621;
+  --rl-ink-muted: #2B5248; /* 满足 WCAG AA (>= 7:1 on mist/white) */
+  --rl-mint-gray: #DDE7DF;
+  --rl-mineral: #427F70; /* 用于刻度线、边框与非小号正文元素 */
+  --rl-border: #C5D4C9;
+  --rl-border-strong: #103D35;
+
+  /* 语义风险色（高对比度） */
+  --rl-warn-bg: #FFF7D6;
+  --rl-warn-border: #8A6500;
+  --rl-warn-ink: #4A3500;
+  --rl-danger-bg: #FDECEC;
+  --rl-danger-border: #9E1C1C;
+  --rl-danger-ink: #6E1010;
+  --rl-ok-bg: #E5F4EC;
+  --rl-ok-ink: #103D35;
+
+  /* 字体与技术刻度 */
+  --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  /* 圆角与尺寸（严格 4-8px） */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* 布局尺度 */
+  --rail-width: 288px;
+  --topbar-height: 56px;
+  --content-max: 1120px;
+
+  /* 动效节奏 */
+  --ease-lab: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-med: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+  }
+}
